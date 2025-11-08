@@ -1,0 +1,10 @@
+#divp{
+    background-color: rgb(200, 220, 220);
+    padding: 0.4em;
+    border-radius: 0.5em;
+    text-align: right;
+    margin: 1em;
+}
+a {
+    text-decoration: none;
+}
