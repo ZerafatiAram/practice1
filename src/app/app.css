@@ -1,0 +1,26 @@
+nav{
+    background-color: rgb(210, 192, 227);
+    display: flex;
+    padding: 0.3em;
+    border-radius: 0.3em;
+    direction: rtl;
+    gap: 0.5em;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(76, 72, 79);
+    background-color: rgb(168, 180, 205);
+    padding: 0.4em;
+    border-radius: 0.3em;
+}
+nav a:hover{
+    background-color: rgb(83, 83, 116);
+    color: aliceblue;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+div{
+    background-color: aliceblue;
+    padding: 0.5em;
+    text-align: center;
+    border-radius: 0.4em;
+}

@@ -1,0 +1,10 @@
+#divs {
+    text-align: right;
+    background-color: rgb(162, 205, 201);
+    border-radius: 0.5em;
+}
+
+ul {
+    padding: 0.5em;
+    list-style-type: none;
+}

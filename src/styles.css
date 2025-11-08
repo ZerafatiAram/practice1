@@ -1,1 +1,14 @@
 /* You can add global styles to this file, and also import other style files */
+body{
+    margin:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 0.51) 0%, rgba(87, 184, 199, 0.6) 49%, rgba(237, 83, 219, 0.58) 100%);
+}
+
+@media (max-width:600px) {
+    body{
+    max-width:98%;
+    padding: 0.2em;
+    }
+}
